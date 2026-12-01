@@ -1,0 +1,234 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "sector": "Energy"
+  },
+  {
+    "symbol": "TCS",
+    "sector": "IT"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "INFY",
+    "sector": "IT"
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "sector": "Telecom"
+  },
+  {
+    "symbol": "ITC",
+    "sector": "FMCG"
+  },
+  {
+    "symbol": "SBIN",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "LTI",
+    "sector": "IT"
+  },
+  {
+    "symbol": "LT",
+    "sector": "Infrastructure"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "sector": "FMCG"
+  },
+  {
+    "symbol": "AXISBANK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "MAHMBANK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "MARUTI",
+    "sector": "Automobile"
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "sector": "Pharma"
+  },
+  {
+    "symbol": "TITAN",
+    "sector": "Consumer Goods"
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "sector": "Automobile"
+  },
+  {
+    "symbol": "TATASTEEL",
+    "sector": "Metals"
+  },
+  {
+    "symbol": "NTPC",
+    "sector": "Power"
+  },
+  {
+    "symbol": "POWERGRID",
+    "sector": "Power"
+  },
+  {
+    "symbol": "ONGC",
+    "sector": "Energy"
+  },
+  {
+    "symbol": "COALINDIA",
+    "sector": "Mining"
+  },
+  {
+    "symbol": "ADANIENT",
+    "sector": "Metals"
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "sector": "Ports"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "sector": "Cement"
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "sector": "Consumer Goods"
+  },
+  {
+    "symbol": "HCLTECH",
+    "sector": "IT"
+  },
+  {
+    "symbol": "WIPRO",
+    "sector": "IT"
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "sector": "Metals"
+  },
+  {
+    "symbol": "GRASIM",
+    "sector": "Cement"
+  },
+  {
+    "symbol": "HDFCLIFE",
+    "sector": "Insurance"
+  },
+  {
+    "symbol": "SBILIFE",
+    "sector": "Insurance"
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "TECHM",
+    "sector": "IT"
+  },
+  {
+    "symbol": "NESTLEIND",
+    "sector": "FMCG"
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "sector": "Banking"
+  },
+  {
+    "symbol": "HINDALCO",
+    "sector": "Metals"
+  },
+  {
+    "symbol": "DIVISLAB",
+    "sector": "Pharma"
+  },
+  {
+    "symbol": "EICHERMOT",
+    "sector": "Automobile"
+  },
+  {
+    "symbol": "M&M",
+    "sector": "Automobile"
+  },
+  {
+    "symbol": "BPCL",
+    "sector": "Energy"
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "sector": "Automobile"
+  },
+  {
+    "symbol": "DRREDDY",
+    "sector": "Pharma"
+  },
+  {
+    "symbol": "TATACONSUM",
+    "sector": "FMCG"
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "sector": "Healthcare"
+  },
+  {
+    "symbol": "CIPLA",
+    "sector": "Pharma"
+  },
+  {
+    "symbol": "BEL",
+    "sector": "Defense"
+  },
+  {
+    "symbol": "HAL",
+    "sector": "Defense"
+  },
+  {
+    "symbol": "VBL",
+    "sector": "FMCG"
+  },
+  {
+    "symbol": "TRENT",
+    "sector": "Retail"
+  },
+  {
+    "symbol": "ZOMATO",
+    "sector": "Tech/Consumer"
+  },
+  {
+    "symbol": "JIOFIN",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "PFC",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "REC",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "IRFC",
+    "sector": "Finance"
+  },
+  {
+    "symbol": "RVNL",
+    "sector": "Infrastructure"
+  }
+]
