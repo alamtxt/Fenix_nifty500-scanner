@@ -1,17 +1,28 @@
-name: Fenix market scan
+
+name: NIFTY 500 Market Scanner
 
 on:
   schedule:
-    # Mon-Fri market hours (~9:15 AM to 3:30 PM IST -> UTC 03:45 to 10:00 every 15 mins)
-    - cron: "*/15 3-10 * * 1-5"
+    # 09:15 IST
+    - cron: "45 3 * * 1-5"
+    # Every 15 minutes from 09:30 to 15:15 IST
+    - cron: "*/15 4-9 * * 1-5"
+    # 15:30 IST
+    - cron: "0 10 * * 1-5"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: nifty500-market-scan
+  cancel-in-progress: false
+
 jobs:
   run-scan:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -21,17 +32,20 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Run Nifty 500 market scan
+      - name: Run NIFTY 500 scanner
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scan.mjs
 
-      - name: Commit and push updated scan.json
+      - name: Save scan and Telegram state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/scan.json
+          git add -A data/
           if git diff --staged --quiet; then
-            echo "No changes in data/scan.json"
+            echo "No data changes to commit"
           else
-            git commit -m "chore(scan): update Nifty 500 scan data [Ashfak Arya]"
+            git commit -m "chore: update NIFTY 500 scanner data"
             git push
           fi
