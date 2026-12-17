@@ -6,15 +6,15 @@
     "universeSource": "OFFICIAL_NIFTY_INDICES_CSV",
     "universeVerified": true,
     "universeCount": 500,
-    "generatedAtUTC": "2026-12-17T10:43:39.803Z",
-    "generatedAtIST": "17/12/2026, 4:13:39 pm",
+    "generatedAtUTC": "2026-12-17T16:25:44.473Z",
+    "generatedAtIST": "17/12/2026, 9:55:44 pm",
     "timeframe": "1D",
     "dataProvider": "Yahoo Finance chart API",
     "totalScanned": 499,
     "failedCount": 1,
     "dataCoveragePct": 99.8,
     "note": "Research scores are not probabilities or guarantees.",
-    "completedAtUTC": "2026-12-17T10:43:59.023Z"
+    "completedAtUTC": "2026-12-17T16:26:06.912Z"
   },
   "summary": {
     "bullishCount": 128,
